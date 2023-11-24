@@ -2,7 +2,7 @@
 
 ## virtio device
 
-rhyper实现的两种virtio device，virtio-blk和virtio-net，在收到driver的请求后，都会将其添加到一个异步任务队列，并向MVM发送SGI（或称IPI）核间中断，MVM读取异步任务后会将其下放到真实设备处理，处理完成后再通知GVM。流程可见：
+rhyper实现的两种virtio device，virtio-blk和virtio-net，在收到driver的请求后，都会将其添加到一个异步任务队列，并向MVM发送SGI（或称IPI）核间中断，MVM读取异步任务后会将其下放到真实设备（直通给MVM）处理，处理完成后再通知GVM。流程可见：
 
 ![image-20231124104643782](https://mdpics4lgw.oss-cn-beijing.aliyuncs.com/aliyun/image-20231124104643782.png)
 
