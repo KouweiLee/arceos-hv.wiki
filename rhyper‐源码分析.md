@@ -49,4 +49,4 @@ rhyper实现了一个简单的virtio-blk设备的驱动程序，目测是可以�
 
 ## 参考资料
 
-1. [[rust_shyper](https://gitee.com/openeuler/rust_shyper/tree/master)](https://gitee.com/openeuler/rust_shyper/tree/master)
+1. [rust_shyper](https://gitee.com/openeuler/rust_shyper/tree/master)
