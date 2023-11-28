@@ -182,6 +182,6 @@ struct virtq_used_elem {
 
 ## 参考资料
 
-1. [[Virtio 原理与实现-知乎](https://zhuanlan.zhihu.com/p/639301753?utm_psn=1704906158266068992)](https://zhuanlan.zhihu.com/p/639301753?utm_psn=1704906158266068992)
-2. [[virtio设备驱动程序](https://rcore-os.cn/rCore-Tutorial-Book-v3/chapter9/2device-driver-2.html#)](https://rcore-os.cn/rCore-Tutorial-Book-v3/chapter9/2device-driver-2.html#)
-3. [[virtio-官方规范](https://docs.oasis-open.org/virtio/virtio/v1.1/csprd01/virtio-v1.1-csprd01.pdf)](https://docs.oasis-open.org/virtio/virtio/v1.1/csprd01/virtio-v1.1-csprd01.pdf)
+1. [Virtio 原理与实现-知乎](https://zhuanlan.zhihu.com/p/639301753?utm_psn=1704906158266068992)
+2. [virtio设备驱动程序](https://rcore-os.cn/rCore-Tutorial-Book-v3/chapter9/2device-driver-2.html#)
+3. [virtio-官方规范](https://docs.oasis-open.org/virtio/virtio/v1.1/csprd01/virtio-v1.1-csprd01.pdf)
